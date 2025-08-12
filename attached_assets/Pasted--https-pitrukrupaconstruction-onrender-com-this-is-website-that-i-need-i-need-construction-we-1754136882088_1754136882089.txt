@@ -1,0 +1,58 @@
+
+https://pitrukrupaconstruction.onrender.com/  this is website that i need 
+i need construction web site, its include client and server side in this site i need show photos and videos of that perticuler section like furniture, Plumbing, renovation ,Electrical Work, Flooring at user side and in admin side admin can upload photo and video and also add more section after add that photos and video give me full planning and give me easy programming language to build it 
+Part	Tech Used	Why?
+Frontend (Client/Admin)	HTML + CSS + JavaScript + Bootstrap	Simple, responsive, and clean
+Backend (Server)	PHP (Core PHP or Laravel)	Widely used, beginner-friendly
+Database	MySQL	Works well with PHP
+Hosting	Localhost (XAMPP) for dev; cPanel or Shared hosting for live	
+Client Side Features
+📌 Homepage
+
+🧰 Section Pages (Furniture, Plumbing, etc.)
+
+📷 Gallery display (images/videos in grid or carousel)
+
+🔍 Dynamic section display using GET parameter or slugs
+
+🛠️ Admin Side Features
+🔐 Login/Logout
+
+🗂️ Add New Section
+
+📤 Upload Photos/Videos to a Section
+
+🧹 Delete or Replace Media (optional)
+
+✅ Basic Dashboard
+I want to build a full-stack responsive construction website with both client and admin interfaces. Use php as backend and HTML/CSS/JavaScript (or Bootstrap) for the frontend.
+
+🧱 Features for Client Side:
+- Show sections: Furniture, Plumbing, Renovation, Electrical Work, Flooring, etc.
+- Each section should display a title, description, images gallery, and embedded videos.
+- Mobile responsive layout.
+- Navigation menu with links to sections.
+
+🛠 Features for Admin Side:
+- Login screen for admin.
+- Dashboard to:
+  - Add/Edit/Delete section names.
+  - Upload images and videos to any section.
+  - View and manage uploaded media.
+- Validate image/video file type and size.
+- Store media in local `/static/uploads/` folder.
+
+📦 Backend:
+- Use Flask for routing and logic.
+- Store section data and media paths in SQLite or MySQL.
+
+🎨 UI Design:
+- Use Bootstrap or simple CSS for styling.
+- Keep it clean, modern, and user-friendly.
+
+📂 Project Structure:
+- `/templates` for HTML files
+- `/static/uploads` for media
+- `app.php` for main backend
+- `admin.db` for data storage
+not use python in whole website or other language i only need PHP as backend
